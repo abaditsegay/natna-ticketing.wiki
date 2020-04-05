@@ -1,4 +1,4 @@
-* * Responsibilities:
+Responsibilities:
 1. Manage Associate:  a user who reviews and approve/reject ticket associates applications
 1. Manage User: a basic who can login to the system
 1. Manage Events: a user who reviews and approve/reject event applications
@@ -14,7 +14,7 @@
 1. Manage Owner Event Users: a user who manages users for owner events
 1. Manage Event Reports: a user who generates reports for events
 
-2. Roles
+Roles
 * ADMIN
 * USER
 
